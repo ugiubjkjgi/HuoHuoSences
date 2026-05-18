@@ -1,0 +1,15 @@
+# Rebuilt Assets repository rules.
+#
+# Keep the Resources folder itself, but ignore everything inside it.
+Resources/*
+!Resources/.gitignore
+
+# The main scene is over GitHub's hard size limit in this repo.
+Scenes/Main.unity
+Scenes/Main.unity.meta
+
+# Local scratch files
+*.bak
+*.tmp
+*.temp
+*~
